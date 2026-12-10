@@ -1,0 +1,41 @@
+ApplicantIncome,CoapplicantIncome,LoanAmount,LoanAmountTerm,CreditHistory,PropertyArea,EmploymentStatus,MaritalStatus,EducationLevel,Dependents,Loan_Status
+1695,2957,230,180,1,Semiurban,Self-employed,Single,Not graduate,0,Y
+10776,651,363,360,1,Urban,Self-employed,Married,Graduate,3+,Y
+7028,2823,158,120,1,Rural,Self-employed,Married,Not graduate,1,Y
+10052,6060,91,240,1,Rural,Employed,Single,Not graduate,2,Y
+4836,2972,199,300,1,Semiurban,Employed,Single,Not graduate,0,Y
+2975,5106,506,240,1,Semiurban,Self-employed,Married,Graduate,3+,Y
+9562,8563,506,240,0,Urban,Self-employed,Married,Graduate,3+,N
+2769,7735,262,360,1,Semiurban,Self-employed,Married,Not graduate,1,Y
+2857,1440,431,360,0,Urban,Employed,Married,Not graduate,0,N
+10216,8481,435,240,1,Rural,Self-employed,Single,Graduate,0,Y
+10296,4450,53,180,0,Urban,Employed,Single,Graduate,3+,Y
+12977,606,387,120,0,Rural,Self-employed,Married,Graduate,3+,N
+7226,2348,46,180,1,Rural,Employed,Married,Not graduate,0,Y
+3984,7540,412,120,1,Rural,Self-employed,Single,Not graduate,3+,Y
+3983,7110,77,240,0,Rural,Employed,Single,Graduate,1,Y
+4208,2651,217,300,1,Urban,Employed,Single,Not graduate,3+,Y
+2688,1973,503,360,0,Urban,Employed,Single,Not graduate,0,N
+11088,5808,84,240,1,Rural,Employed,Married,Not graduate,3+,Y
+11722,4376,62,360,1,Rural,Employed,Married,Not graduate,2,Y
+7695,6996,253,180,1,Urban,Self-employed,Single,Not graduate,0,Y
+10636,525,320,240,1,Urban,Employed,Married,Graduate,3+,Y
+6930,7699,192,360,1,Semiurban,Employed,Single,Graduate,3+,Y
+11306,5446,209,180,0,Semiurban,Self-employed,Married,Not graduate,3+,Y
+6018,8494,225,180,0,Rural,Self-employed,Single,Not graduate,0,N
+7810,843,122,120,1,Semiurban,Employed,Married,Not graduate,1,Y
+2081,5893,516,300,1,Rural,Self-employed,Married,Graduate,1,Y
+3792,1297,165,180,1,Semiurban,Employed,Single,Graduate,3+,Y
+7474,7802,181,180,1,Urban,Self-employed,Married,Not graduate,0,Y
+3305,7680,146,240,1,Semiurban,Self-employed,Married,Not graduate,2,Y
+5360,4728,413,300,1,Semiurban,Employed,Married,Graduate,1,Y
+1434,1899,378,240,1,Rural,Self-employed,Married,Not graduate,1,Y
+6569,2481,111,240,1,Urban,Employed,Single,Not graduate,0,Y
+3089,5345,459,360,1,Urban,Self-employed,Married,Graduate,3+,Y
+8656,1857,320,120,1,Rural,Self-employed,Single,Graduate,0,Y
+5793,5234,298,120,1,Semiurban,Employed,Married,Graduate,2,Y
+10633,4730,199,300,0,Urban,Employed,Married,Graduate,2,N
+2286,7203,72,300,1,Semiurban,Self-employed,Single,Graduate,1,Y
+9821,6834,148,180,0,Urban,Employed,Single,Not graduate,0,N
+1820,8702,46,360,1,Rural,Self-employed,Single,Graduate,3+,Y
+11449,4317,222,240,1,Semiurban,Employed,Single,Graduate,1,Y

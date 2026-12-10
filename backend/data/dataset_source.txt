@@ -1,0 +1,1 @@
+Synthetic educational dataset (generated locally; not real lending records).
